@@ -1,0 +1,68 @@
+﻿from,output,type,to,input
+Cannon arm,Toggled,on/off,Cannon trigger,arm
+Cannon fire,Pressed,on/off,Cannon trigger,fire
+Cannon radar,Toggled,on/off,Cannon trigger,radar
+Cannon target,X out,number,Math is hard 101,target position X
+Cannon target,Y out,number,Math is hard 101,target position Y
+Cannon target,height out,number,Math is hard 101,target position A
+Cannon target,right target,on/off,Cannon trigger,right target
+Cannon trigger,clear,on/off,Cannon clear,Indicator Light
+Cannon trigger,out,on/off,Auto Loader,Fire
+Enter for Guillotine,Pressed,on/off,Number keys,Guillotine
+Enter for Guillotine,Pressed,on/off,Target standard,Enter for Guillotine
+Enter for MK41,Pressed,on/off,Number keys,MK41
+Enter for MK41,Pressed,on/off,Target standard,Enter for MK41
+Enter for cannon,Pressed,on/off,Number keys,cannon
+Enter for cannon,Pressed,on/off,Target standard,Enter for cannon
+Enter for guns,Pressed,on/off,Number keys,guns
+Enter for guns,Pressed,on/off,Target standard,Enter for guns
+Enter for missiles,Pressed,on/off,Number keys,missiles
+Enter for missiles,Pressed,on/off,Target standard,Enter for missiles
+FCS Type 6,SRD3,composite,Target standard,contacts
+Guillotine fire,Pressed,on/off,Point given,Guillotine fire
+Gun select,Pressed,on/off,Number keys,gun select
+Instrument Panel Number Input,Input 1,number,Cannon target,X
+Instrument Panel Number Input,Input 2,number,Cannon target,Y
+Instrument Panel Number Input,Input 3,number,Cannon target,height
+MK41 fire,Pressed,on/off,Point given,MK41 fire
+Map coordinates,Output A,number,Number keys,map x
+Map coordinates,Output B,number,Number keys,map y
+Map coordinates,Pulse,on/off,Number keys,map
+Missile select,Pressed,on/off,Number keys,missile select
+Number keys,Video,video,monitor_2x3,Video Signal
+Number keys,cn,number,Cannon target,number
+Number keys,cn,number,Cannon trigger,number
+Number keys,cn,number,Target standard,cn
+Number keys,gn,number,Target standard,gn
+Number keys,gx,number,Target standard,gx
+Number keys,gy,number,Target standard,gy
+Number keys,in,number,Target standard,in
+Number keys,ix,number,Target standard,ix
+Number keys,iy,number,Target standard,iy
+Number keys,pantsir,number,FCS Type 6,track number
+Number keys,pantsir,number,Outside view ahead,typed
+Number keys,pantsir,number,Outside view astern,typed
+Number keys,pantsir,number,Outside view port,typed
+Number keys,pantsir,number,Outside view starboard,typed
+Number keys,pantsir,number,Radar picture,typed
+Number keys,select,on/off,Panel switches,b3
+Number keys,slot,number,Radar picture,slot
+Number keys,value,number,Radar picture,value
+Point given,Guillotine fire ok,on/off,Next rack,trigger
+Point given,MK41 fire ok,on/off,MK41 trigger,fire
+Point given,gx to launcher,number,1x6m,x
+Point given,gy to launcher,number,1x6m,y
+Point given,ix to launcher,number,hatch door,target x
+Point given,iy to launcher,number,hatch door,target y
+Target standard,cx out,number,Cannon target,wanted X
+Target standard,cx out,number,Cannon trigger,wanted X
+Target standard,cy out,number,Cannon target,wanted Y
+Target standard,cy out,number,Cannon trigger,wanted Y
+Target standard,gx out,number,Point given,gx
+Target standard,gy out,number,Point given,gy
+Target standard,ix out,number,Point given,ix
+Target standard,iy out,number,Point given,iy
+gate_float_switch_input,Switched Value,number,Cannon trigger,raised
+monitor_2x3,Touch Output,composite,Number keys,touch
+multibody_turret_medium_a,Current Rotation,number,Cannon trigger,turned
+radar,Target Distance,number,Cannon trigger,distance

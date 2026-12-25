@@ -1,0 +1,3 @@
+-- between the cannon's own radar and its aiming computer. As built it only passes on what that radar sees (within 45 degrees of the barrel it takes the biggest ship, not the nearest: measured); the owner of the ship writes his own here.
+-- numbers in: 1-3 X Y height of what the cannon's radar sees now, 4-5 X Y of the target wanted (from "Target standard"), 6 its number (0: none given; with a number and 4-5 at 0 0 it has been lost). numbers out: 1-3 X Y height of what the cannon aims at. on/off out: 1 it may fire (off: the wanted target is not the one it sees)
+function onTick() for i=1,3 do output.setNumber(i,input.getNumber(i)) end output.setBool(1,true) end

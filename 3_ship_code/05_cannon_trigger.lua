@@ -1,0 +1,4 @@
+-- safety catch of the deck gun; it can only say no. in: fire, arm, radar on, right target; distance the gun's radar reads, turret angle (turns), height angle asked for, number of the target asked for (0: none) and where it is (0, 0: lost, then no shot: it would be at some other ship).
+-- the game stops a script for good that once takes over a second: the gun then wanders off with its last order. An order that has not changed at all for 2 s is such a one
+old,still=0,0
+function onTick() local B,N=input.getBool,input.getNumber still=B(3) and N(3)==old and still+1 or 0 old=N(3) local a=(N(2)*360+180)%360-180 local ok=B(2) and still<120 and (not B(3) or N(1)>60 and B(4) and (N(4)==0 or N(5)~=0 or N(6)~=0)) and a<145 and a>-172 and N(3)>-0.012 output.setBool(1,ok and B(1)) output.setBool(2,ok) end
